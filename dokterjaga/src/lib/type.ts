@@ -22,6 +22,7 @@ export interface Permission {
   id_permission: number;
   permission_name: string;
   description?: string | null;
+  route?: string;
 }
 
 export interface User {
