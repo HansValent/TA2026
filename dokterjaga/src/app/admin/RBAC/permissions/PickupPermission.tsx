@@ -136,11 +136,6 @@ export default function PickupPermission() {
       alert("Route tidak boleh kosong")
       return
     }
-    const newItem: Permission = {
-      id_permission: Date.now() + Math.random(),
-      permission_name: manualRoute,
-      route: manualRoute,
-    }
     setNewPermissions(prev => [...prev, newItem])
     setManualRoute("")
   }
